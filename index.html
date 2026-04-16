@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <article class="profile-card" data-testid="test-profile-card">
+        <div class="card-inner">
+            <div class="avatar-section">
+                <figure>
+                    <img 
+                        src="asset/profile picture.png" 
+                        alt="Image of Joshua Lemoha"
+                        data-testid="test-user-avatar"
+                        width="160"
+                        height="160"
+                        loading="eager"
+                    >
+                    <figcaption>profile avatar</figcaption>
+                </figure>
+            </div>
+
+            <div class="info-section">
+                <header>
+                    <h2 data-testid="test-user-name">Joshua Lemoha</h2>
+                </header>
+
+                <p class="bio" data-testid="test-user-bio">
+                    Frontend Developer and Graphic Designer passionate about turning ideas into clean, inclusive, pixel-perfect experiences. Currently part of the HNG Internship program..
+                </p>
+
+                <div class="time-block" aria-live="polite">
+                    <span class="time-label">epoch timestamp (ms):</span>
+                    <span class="time-ms" data-testid="test-user-time">----</span>
+                </div>
+
+                <div class="social-section">
+                    <h3>connect</h3>
+                    <nav aria-label="Social media links">
+                        <ul class="social-links-list" data-testid="test-user-social-links">
+                            <li>
+                                <a href="https://x.com/LemohaJoshua" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter">
+                                    Twitter
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://github.com/lemohajoshua" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github">
+                                    GitHub
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://linkedin.com/in/joshua-lemoha-b52b822a2" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin">
+                                    LinkedIn
+                                </a>
+                            </li>
+                        </ul>
+
+                    </nav>
+                </div>
+
+                <div class="two-column-lists">
+                    <section class="hobbies-section">
+                        <h3>Hobbies & Interests</h3>
+                        <ul data-testid="test-user-hobbies">
+                            <li>Coding</li>
+                            <li>Reading</li>
+                            <li>Designing</li>
+                        </ul>
+                    </section>
+
+                    <section class="dislikes-section">
+                        <h3>Dislikes</h3>
+                        <ul data-testid="test-user-dislikes">
+                            <li>getting stuck in traffic</li>
+                        </ul>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <script src="script.js"></script>
+</body>
+</html>
